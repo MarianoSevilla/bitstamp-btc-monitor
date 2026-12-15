@@ -4,18 +4,9 @@
   "pair": "BTC/USD",
   "step_seconds": 86400,
   "exclude_current_candle": true,
-  "fetched_at_utc": "2026-12-14T00:57:41+00:00",
-  "latest_completed_utc": "2026-12-13",
+  "fetched_at_utc": "2026-12-15T12:41:30+00:00",
+  "latest_completed_utc": "2026-12-14",
   "candles": [
-    {
-      "date_utc": "2026-10-15",
-      "timestamp": 1792022400,
-      "open": "81576.88",
-      "high": "82545.51",
-      "low": "79693.84",
-      "close": "82131.10",
-      "volume": "1976.15882368"
-    },
     {
       "date_utc": "2026-10-16",
       "timestamp": 1792108800,
@@ -546,6 +537,15 @@
       "low": "47410.00",
       "close": "47577.02",
       "volume": "642.62878498"
+    },
+    {
+      "date_utc": "2026-12-14",
+      "timestamp": 1797206400,
+      "open": "47569.46",
+      "high": "47989.99",
+      "low": "45030.00",
+      "close": "45693.17",
+      "volume": "1952.20429444"
     }
   ]
 }
